@@ -39,3 +39,5 @@ Maintainer of **[T3](https://github.com/TiMO-Abod/T3)** — a hardened TypeScrip
 | Releases | Attested via Sigstore · staged npm publishing · GHCR SBOM |
 
 *Created in [T3 Code](https://t3.codes).*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:450c11,100:dc2626&height=60&section=footer" width="100%" />
