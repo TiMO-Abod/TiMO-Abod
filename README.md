@@ -1,43 +1,26 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,100:450c11&height=140&section=header&text=TiMO&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="TiMO. A line of red dye runs straight through a pipe, then breaks into turbulence." width="100%">
+</picture>
 
-# Hi, I'm TiMO 👋
+I study oil and gas refining at Northern Technical University, and I build software in TypeScript.
 
-Maintainer of **[T3](https://github.com/TiMO-Abod/T3)** — a hardened TypeScript workspace.
+## Projects
 
-![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18318/badge)
-[![OpenSSF Baseline](https://www.bestpractices.dev/projects/18318/baseline)](https://www.bestpractices.dev/projects/18318)
-[![REUSE status](https://api.reuse.software/badge/github.com/TiMO-Abod/T3)](https://api.reuse.software/info/github.com/TiMO-Abod/T3)
+**[Bina](https://github.com/TiMO-Abod/Bina)** is a TypeScript workspace with testing, security scanning and signed releases already set up, so a new project starts with them in place.
 
-## ⚡ What I care about
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18368/badge)](https://www.bestpractices.dev/projects/18368)
+[![npm version](https://img.shields.io/npm/v/@timo-abod/bina?logo=npm)](https://www.npmjs.com/package/@timo-abod/bina)
 
-- **Supply-chain security**: SHA-pinned actions, signed commits, artifact attestations (Sigstore), dependency policies.
-- **Quality gates**: 100% coverage, property-based tests, static analysis (CodeQL/OSV), reproducible releases.
-- **Automation**: release-please, Dependabot, GitHub Actions with least-privilege tokens.
+**[NTU · PCH · OGR](https://ntu-pch-ogr.pages.dev/)** is an Arabic archive of my coursework, reports and lab experiments. It includes an [interactive Reynolds experiment](https://ntu-pch-ogr.pages.dev/simulators/reynolds/), the one drawn above.
 
-## 📊 GitHub Stats
+<div dir="rtl">
 
-![TiMO's GitHub stats](https://github-readme-stats.vercel.app/api?username=TiMO-Abod&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TiMO-Abod&layout=compact&theme=radical&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=TiMO-Abod&theme=radical&hide_border=true)
+## بالعربية
 
-## 🛠️ Tech
+أدرس تكرير النفط والغاز في الجامعة التقنية الشمالية، وأبني برمجيات بلغة TypeScript.
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,pnpm,git,github,vscode,md,ai&theme=dark" />
-</a>
+- **[Bina](https://github.com/TiMO-Abod/Bina/blob/main/README.ar.md)**: مساحة عمل TypeScript جاهزة بالاختبارات وفحوص الأمان والإصدارات الموقّعة، ليبدأ بها أي مشروع جديد.
+- **[الأرشيف الأكاديمي](https://ntu-pch-ogr.pages.dev/)**: موادي الدراسية وتقاريري وتجاربي المختبرية، ومعها [محاكاة تفاعلية لتجربة رينولدز](https://ntu-pch-ogr.pages.dev/simulators/reynolds/)، وهي المرسومة في الأعلى.
 
-## 👤 Profile views
-
-![Profile views](https://komarev.com/ghpvc/?username=TiMO-Abod&color=e95420&style=flat-square)
-
-## 🔗 T3 highlights
-
-| | |
-|---|---|
-| Badges | OpenSSF Best Practices **Silver** + Baseline 1/2/3 + REUSE |
-| Gates | 8 required checks · Node 22/24/26 matrix · CodeQL · OSV-Scanner · zizmor |
-| Releases | Attested via Sigstore · staged npm publishing · GHCR SBOM |
-
-*Created in [T3 Code](https://t3.codes).*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:450c11,100:dc2626&height=60&section=footer" width="100%" />
+</div>
